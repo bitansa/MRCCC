@@ -165,8 +165,8 @@ effectSizes(fit)
 }
 \references{
 Sarkar B, Ni Y (2026). MR-CCC: Bayesian Mendelian Randomization for
-Causal Cell-Cell Communication. Bioinformatics (in press).
-arXiv:2604.23917.
+Causal Cell-Cell Communication. Bioinformatics, btag852.
+\doi{10.1093/bioinformatics/btag852}
 
 Gelman A, Rubin DB (1992). Inference from iterative simulation using
 multiple sequences. Statistical Science 7(4):457-472.

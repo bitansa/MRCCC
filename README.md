@@ -1,5 +1,9 @@
 # MRCCC
 
+[![Bioconductor](https://bioconductor.org/shields/years-in-bioc/MRCCC.svg)](https://bioconductor.org/packages/MRCCC)
+[![Bioconductor build](https://bioconductor.org/shields/build/release/bioc/MRCCC.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/MRCCC/)
+[![Paper](https://img.shields.io/badge/Bioinformatics-10.1093%2Fbioinformatics%2Fbtag852-blue)](https://doi.org/10.1093/bioinformatics/btag852)
+
 Bayesian Mendelian randomization for causal cell-cell communication.
 
 MRCCC implements MR-CCC, a Bayesian Mendelian randomization framework for
@@ -18,7 +22,7 @@ many triplets.
 
 ## Installation
 
-Once the package is available from Bioconductor:
+Install the package from Bioconductor:
 
 ```r
 if (!requireNamespace("BiocManager", quietly = TRUE))
@@ -131,8 +135,8 @@ processed data used by those scripts are archived on Zenodo under DOI
 ## Citation
 
 Sarkar B, Ni Y (2026). MR-CCC: Bayesian Mendelian Randomization for Causal
-Cell-Cell Communication. Bioinformatics, in press. Preprint:
-arXiv:2604.23917. <https://arxiv.org/abs/2604.23917>
+Cell-Cell Communication. Bioinformatics, btag852.
+<https://doi.org/10.1093/bioinformatics/btag852>
 
 ```r
 citation("MRCCC")
