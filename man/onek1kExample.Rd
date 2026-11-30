@@ -57,8 +57,8 @@ mapping identifies cell type-specific genetic control of autoimmune
 disease. Science 376(6589):eabf3041.
 
 Sarkar B, Ni Y (2026). MR-CCC: Bayesian Mendelian Randomization for
-Causal Cell-Cell Communication. Bioinformatics (in press).
-arXiv:2604.23917.
+Causal Cell-Cell Communication. Bioinformatics, btag852.
+\doi{10.1093/bioinformatics/btag852}
 }
 \seealso{
 \code{\link[=buildTriplet]{buildTriplet()}}, \code{\link[=mrcccScreen]{mrcccScreen()}}

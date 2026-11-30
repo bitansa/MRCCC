@@ -44,8 +44,8 @@ A worked analysis, on simulated and real data, is in
 
 \references{
 Sarkar B, Ni Y (2026). MR-CCC: Bayesian Mendelian Randomization for
-Causal Cell-Cell Communication. Bioinformatics (in press).
-arXiv:2604.23917.
+Causal Cell-Cell Communication. Bioinformatics, btag852.
+\doi{10.1093/bioinformatics/btag852}
 }
 \seealso{
 Useful links:

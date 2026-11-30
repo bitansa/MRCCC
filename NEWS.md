@@ -1,3 +1,9 @@
+# MRCCC 1.0.1
+
+* The paper that describes MR-CCC is published in Bioinformatics
+  (doi:10.1093/bioinformatics/btag852). The CITATION entry, the README, the
+  help pages and the vignette now cite it.
+
 # MRCCC 0.99.7
 
 * `onek1kExample()` provides a small real-data example from the OneK1K
