@@ -108,7 +108,7 @@ S4Vectors::metadata(sel)
 }
 \references{
 Sarkar B, Ni Y (2026). MR-CCC: Bayesian Mendelian Randomization for
-Causal Cell-Cell Communication. Bioinformatics, btag852.
+Causal Cell-Cell Communication. Bioinformatics, 42(12), btag852.
 \doi{10.1093/bioinformatics/btag852}
 }
 \seealso{

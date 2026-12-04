@@ -135,7 +135,7 @@ processed data used by those scripts are archived on Zenodo under DOI
 ## Citation
 
 Sarkar B, Ni Y (2026). MR-CCC: Bayesian Mendelian Randomization for Causal
-Cell-Cell Communication. Bioinformatics, btag852.
+Cell-Cell Communication. Bioinformatics, 42(12), btag852.
 <https://doi.org/10.1093/bioinformatics/btag852>
 
 ```r
