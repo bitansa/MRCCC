@@ -1,3 +1,8 @@
+# MRCCC 1.0.2
+
+* The citation of the paper gives its volume and issue: Bioinformatics,
+  42(12), btag852.
+
 # MRCCC 1.0.1
 
 * The paper that describes MR-CCC is published in Bioinformatics

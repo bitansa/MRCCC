@@ -6,12 +6,14 @@ bibentry(
   author  = c(person("Bitan", "Sarkar"), person("Yang", "Ni")),
   journal = "Bioinformatics",
   year    = "2026",
+  volume  = "42",
+  number  = "12",
   pages   = "btag852",
   doi     = "10.1093/bioinformatics/btag852",
   textVersion = paste(
     "Sarkar B, Ni Y (2026).",
     "MR-CCC: Bayesian Mendelian Randomization for Causal Cell-Cell Communication.",
-    "Bioinformatics, btag852.",
+    "Bioinformatics, 42(12), btag852.",
     "doi:10.1093/bioinformatics/btag852"
   )
 )
